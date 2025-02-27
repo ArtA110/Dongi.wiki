@@ -90,9 +90,11 @@ Dongi is licensed under the MIT License.
 
 We would like to thank the following libraries, tools and individuals that have been instrumental in the development of Dongi:
 
-- **Django**: A web framework for perfectionists with deadlines.
-- **SaraHosseini**: Software Engineer
+- **Django**: A web framework for perfectionists with deadlines.  
+*individuals*:  
+- **Sara Hosseinikhah**: Software Engineer
 - **Alireza Tabatabaeian**: Software Engineer
+- **Arshia Rezagholi**: Software Engineer
 
 **8. Contact Information**
 
